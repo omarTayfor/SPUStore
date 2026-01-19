@@ -1,0 +1,35 @@
+/* Bootstrap 5.3.0 CSS - Placeholder for production use */
+/* In production, download from https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css */
+
+/* Basic Bootstrap-like styles for testing */
+.container { max-width: 1200px; margin: 0 auto; padding: 0 15px; }
+.row { display: flex; flex-wrap: wrap; margin: 0 -15px; }
+.col, .col-1, .col-2, .col-3, .col-4, .col-5, .col-6, .col-7, .col-8, .col-9, .col-10, .col-11, .col-12 { padding: 0 15px; }
+.col-12 { width: 100%; }
+.col-6 { width: 50%; }
+.col-4 { width: 33.333333%; }
+.col-3 { width: 25%; }
+
+.btn { padding: 8px 16px; border: 1px solid transparent; border-radius: 4px; text-decoration: none; display: inline-block; }
+.btn-primary { background: #007bff; color: white; border-color: #007bff; }
+.btn-secondary { background: #6c757d; color: white; border-color: #6c757d; }
+
+.navbar { padding: 1rem 0; }
+.navbar-brand { font-weight: bold; }
+.nav-link { padding: 0.5rem 1rem; text-decoration: none; }
+
+.card { border: 1px solid #dee2e6; border-radius: 0.375rem; }
+.card-body { padding: 1rem; }
+.card-title { margin-bottom: 0.5rem; }
+
+.form-control { padding: 0.375rem 0.75rem; border: 1px solid #ced4da; border-radius: 0.375rem; width: 100%; }
+.form-select { padding: 0.375rem 2.25rem 0.375rem 0.75rem; border: 1px solid #ced4da; border-radius: 0.375rem; }
+
+@media (max-width: 768px) {
+    .col-sm-6 { width: 50%; }
+    .col-sm-12 { width: 100%; }
+}
+
+@media (max-width: 576px) {
+    .col-6, .col-4, .col-3 { width: 100%; }
+}

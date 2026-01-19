@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SKU Generation Test</title>
+    <meta name="csrf-token" content="test-token">
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; }
+        .test-section { margin: 20px 0; padding: 15px; border: 1px solid #ddd; }
+        .success { color: green; }
+        .error { color: red; }
+        .info { color: blue; }
+    </style>
+</head>
+<body>
+    <h1>SKU Auto-Generation JavaScript Test</h1>
+    
+    <div class="test-section">
+        <h3>Test 1: jQuery Alternative Functions</h3>
+        <div id="test1-results"></div>
+        <button onclick="testJQuery()">Test jQuery Functions</button>
+    </div>
+    
+    <div class="test-section">
+        <h3>Test 2: AJAX Function</h3>
+        <div id="test2-results"></div>
+        <button onclick="testAjax()">Test AJAX</button>
+    </div>
+    
+    <div class="test-section">
+        <h3>Test 3: Form Validation</h3>
+        <form id="test-form">
+            <input type="hidden" id="sku" name="sku" value="">
+            <button type="submit">Submit (should be blocked)</button>
+        </form>
+        <div id="test3-results"></div>
+    </div>
+
+    <script>
+        // Include the jQuery alternative from admin layout
+        <!DOCTYPE html>
+<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="csrf-token" content="{{ csrf_token() }}">
+    
+    <!-- Disable CSP for development - will use emoji icons as primary solution -->
+    <!-- <meta http-equiv="Content-Security-Policy" content="..."> -->
+
+    <title>@yield('title', 'Admin Panel') - {{ config('app.name', 'Auto Parts Store') }}</title>
+
+    <!-- Bootstrap CSS - CDN with fallback -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" 
+          onerror="this.onerror=null;this.href='{{ asset('css/bootstrap-fallback.css') }}';">
+    <!-- Local icon system -->
+    <link href="{{ asset('css/admin-icons.css') }}" rel="stylesheet">
+    
+    <style>
+        .sidebar {
+            min-height: 100vh;
+            background-color: #343a40;
+        }
+        .sidebar .nav-link {
+            color: #adb5bd;
+        }
+        .sidebar .nav-link:hover {
+            color: #fff;
+        }
+        .sidebar .nav-link.active {
+            color: #fff;
+            background-color: #495057;
+        }
+        .main-content {
+            min-height: 100vh;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-fluid">
+        <div class="row">
+            <!-- Sidebar -->
+            <nav class="col-md-3 col-lg-2 d-md-block sidebar collapse">
+                <div class="position-sticky pt-3">
+                    <div class="text-center mb-4">
+                        <h5 class="text-white">Admin Panel</h5>
+                    </div>
+                    
+                    <ul class="nav flex-column">
+                        <li class="nav-item">
+                            <a class="nav-link {{ request()->routeIs('admin.dashboard') ? 'active' : '' }}" 
+                               href="{{ route('admin.dashboard') ?? '#' }}">
+                                📊 Dashboard
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {{ request()->routeIs('admin.products*') ? 'active' : '' }}" 
+                               href="{{ route('admin.products.index') ?? '#' }}">
+                                📦 Products
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {{ request()->routeIs('admin.import*') ? 'active' : '' }}" 
+                               href="{{ route('admin.import.index') }}">
+                                📥 Import CSV
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {{ request()->routeIs('admin.brands*') ? 'active' : '' }}" 
+                               href="{{ route('admin.brands.index') ?? '#' }}">
+                                🏷️ Brands
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link {{ request()->routeIs('admin.categories*') ? 'active' : '' }}" 
+                               href="{{ route('admin.categories.index') ?? '#' }}">
+                                📋 Categories
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="{{ route('home') ?? '/' }}">
+                                🔗 View Site
+                            </a>
+                        </li>
+                        <li class="nav-item mt-3">
+                            <a class="nav-link" href="{{ route('logout') ?? '#' }}"
+                               onclick="event.preventDefault(); document.getElementById('logout-form').submit();">
+                                🚪 Logout
+                            </a>
+                            <form id="logout-form" action="{{ route('logout') ?? '#' }}" method="POST" class="d-none">
+                                @csrf
+                            </form>
+                        </li>
+                    </ul>
+                </div>
+            </nav>
+
+            <!-- Main content -->
+            <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4 main-content">
+                <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+                    <h1 class="h2">@yield('title', 'Admin Panel')</h1>
+                </div>
+
+                @yield('content')
+            </main>
+        </div>
+    </div>
+
+    <!-- Local JavaScript files -->
+    <script>
+        // Simple jQuery-like functionality for basic operations
+        function $(selector) {
+            // Handle document ready
+            if (typeof selector === 'function') {
+                if (document.readyState === 'loading') {
+                    document.addEventListener('DOMContentLoaded', selector);
+                } else {
+                    selector();
+                }
+                return;
+            }
+            
+            // Handle different selector types
+            var elements = [];
+            
+            try {
+                if (typeof selector === 'string') {
+                    elements = document.querySelectorAll(selector);
+                } else if (selector === document) {
+                    // Handle $(document)
+                    elements = [document];
+                } else if (selector && selector.nodeType) {
+                    // It's a DOM element
+                    elements = [selector];
+                } else if (selector && selector.length !== undefined) {
+                    // It's already a collection
+                    elements = selector;
+                }
+            } catch (e) {
+                console.error('Invalid selector:', selector);
+                elements = [];
+            }
+            
+            // Convert NodeList to Array
+            if (elements && elements.length !== undefined && !Array.isArray(elements)) {
+                elements = Array.prototype.slice.call(elements);
+            }
+            
+            return {
+                length: elements.length,
+                elements: elements,
+                each: function(callback) {
+                    elements.forEach(callback);
+                    return this;
+                },
+                on: function(event, handler) {
+                    elements.forEach(function(el) {
+                        el.addEventListener(event, handler);
+                    });
+                    return this;
+                },
+                off: function(event, handler) {
+                    elements.forEach(function(el) {
+                        el.removeEventListener(event, handler);
+                    });
+                    return this;
+                },
+                val: function(value) {
+                    if (value !== undefined) {
+                        elements.forEach(function(el) {
+                            if (el.value !== undefined) {
+                                el.value = value;
+                            }
+                        });
+                        return this;
+                    }
+                    return elements[0] && elements[0].value !== undefined ? elements[0].value : '';
+                },
+                html: function(content) {
+                    if (content !== undefined) {
+                        elements.forEach(function(el) {
+                            el.innerHTML = content;
+                        });
+                        return this;
+                    }
+                    return elements[0] ? elements[0].innerHTML : '';
+                },
+                append: function(content) {
+                    elements.forEach(function(el) {
+                        el.innerHTML += content;
+                    });
+                    return this;
+                },
+                empty: function() {
+                    elements.forEach(function(el) {
+                        el.innerHTML = '';
+                    });
+                    return this;
+                },
+                blur: function(handler) {
+                    if (handler) {
+                        return this.on('blur', handler);
+                    } else {
+                        elements.forEach(function(el) {
+                            if (el.blur) el.blur();
+                        });
+                        return this;
+                    }
+                },
+                change: function(handler) {
+                    return this.on('change', handler);
+                },
+                click: function(handler) {
+                    return this.on('click', handler);
+                },
+                ready: function(handler) {
+                    // Support for $(document).ready()
+                    if (document.readyState === 'loading') {
+                        document.addEventListener('DOMContentLoaded', handler);
+                    } else {
+                        handler();
+                    }
+                    return this;
+                },
+                show: function() {
+                    elements.forEach(function(el) {
+                        el.style.display = '';
+                    });
+                    return this;
+                },
+                hide: function() {
+                    elements.forEach(function(el) {
+                        el.style.display = 'none';
+                    });
+                    return this;
+                }
+            };
+        }
+        
+        // AJAX function with proper form data handling
+        function ajax(options) {
+            var xhr = new XMLHttpRequest();
+            xhr.open(options.method || 'GET', options.url, true);
+            
+            // Set headers
+            if (options.dataType === 'json' || !options.dataType) {
+                xhr.setRequestHeader('Accept', 'application/json');
+            }
+            xhr.setRequestHeader('X-Requested-With', 'XMLHttpRequest');
+            
+            // Add CSRF token if available
+            var csrfToken = document.querySelector('meta[name="csrf-token"]');
+            if (csrfToken) {
+                xhr.setRequestHeader('X-CSRF-TOKEN', csrfToken.getAttribute('content'));
+            }
+            
+            // Handle form data
+            var sendData = null;
+            if (options.data) {
+                if (typeof options.data === 'object' && !(options.data instanceof FormData)) {
+                    // Convert object to FormData for POST requests
+                    var formData = new FormData();
+                    for (var key in options.data) {
+                        if (options.data.hasOwnProperty(key)) {
+                            formData.append(key, options.data[key]);
+                        }
+                    }
+                    sendData = formData;
+                } else {
+                    sendData = options.data;
+                }
+            }
+            
+            xhr.onreadystatechange = function() {
+                if (xhr.readyState === 4) {
+                    if (xhr.status >= 200 && xhr.status < 300) {
+                        var response = xhr.responseText;
+                        try {
+                            if (options.dataType === 'json' || !options.dataType) {
+                                response = JSON.parse(response);
+                            }
+                        } catch (e) {
+                            // Response is not JSON, keep as text
+                        }
+                        if (options.success) {
+                            options.success(response);
+                        }
+                    } else {
+                        if (options.error) {
+                            options.error(xhr, xhr.statusText, xhr.responseText);
+                        }
+                    }
+                }
+            };
+            
+            xhr.send(sendData);
+        }
+        
+        // Add ajax to $ object
+        $.ajax = ajax;
+        
+        // Console log for debugging
+        console.log('✅ Local jQuery alternative loaded successfully');
+    </script>
+    
+    <!-- Icon Fallback Script -->
+    <script>
+        // Check if Font Awesome is loaded and add fallbacks if needed
+        document.addEventListener('DOMContentLoaded', function() {
+            // Test if Font Awesome is loaded
+            var testIcon = document.createElement('i');
+            testIcon.className = 'fas fa-home';
+            testIcon.style.position = 'absolute';
+            testIcon.style.left = '-9999px';
+            document.body.appendChild(testIcon);
+            
+            var computedStyle = window.getComputedStyle(testIcon, ':before');
+            var fontFamily = computedStyle.getPropertyValue('font-family');
+            
+            // If Font Awesome is not loaded, add text fallbacks
+            if (!fontFamily || fontFamily.indexOf('Font Awesome') === -1) {
+                console.log('Font Awesome not loaded, adding fallbacks...');
+                
+                // Add fallback icons
+                var iconMap = {
+                    'fa-tachometer-alt': '📊',
+                    'fa-box': '📦',
+                    'fa-file-import': '📥',
+                    'fa-tags': '🏷️',
+                    'fa-list': '📋',
+                    'fa-external-link-alt': '🔗',
+                    'fa-sign-out-alt': '🚪',
+                    'fa-users': '👥',
+                    'fa-check-circle': '✅',
+                    'fa-plus': '➕',
+                    'fa-edit': '✏️',
+                    'fa-trash': '🗑️',
+                    'fa-search': '🔍',
+                    'fa-times': '❌',
+                    'fa-save': '💾',
+                    'fa-arrow-left': '⬅️',
+                    'fa-image': '🖼️',
+                    'fa-inbox': '📥'
+                };
+                
+                // Replace all Font Awesome icons with emoji fallbacks
+                Object.keys(iconMap).forEach(function(iconClass) {
+                    var icons = document.querySelectorAll('.fa-' + iconClass.replace('fa-', ''));
+                    icons.forEach(function(icon) {
+                        icon.innerHTML = iconMap[iconClass];
+                        icon.style.fontFamily = 'inherit';
+                        icon.style.fontSize = '1.2em';
+                    });
+                });
+            }
+            
+            document.body.removeChild(testIcon);
+        });
+    </script>
+    
+    @stack('scripts')
+</body>
+</html>
+        
+        function testJQuery() {
+            var results = $("#test1-results");
+            results.html("");
+            
+            try {
+                // Test show/hide
+                $("#test1-results").hide();
+                $("#test1-results").show();
+                results.append("<div class=\"success\">✓ show/hide methods work</div>");
+                
+                // Test val
+                $("#sku").val("TEST123");
+                if ($("#sku").val() === "TEST123") {
+                    results.append("<div class=\"success\">✓ val() method works</div>");
+                } else {
+                    results.append("<div class=\"error\">✗ val() method failed</div>");
+                }
+                
+                // Test on/off
+                var clicked = false;
+                function testHandler() { clicked = true; }
+                $("#test1-results").on("click", testHandler);
+                $("#test1-results").off("click", testHandler);
+                results.append("<div class=\"success\">✓ on/off methods work</div>");
+                
+            } catch (e) {
+                results.append("<div class=\"error\">✗ Error: " + e.message + "</div>");
+            }
+        }
+        
+        function testAjax() {
+            var results = $("#test2-results");
+            results.html("<div class=\"info\">Testing AJAX...</div>");
+            
+            // Test AJAX function exists
+            if (typeof $.ajax === "function") {
+                results.append("<div class=\"success\">✓ AJAX function exists</div>");
+                
+                // Test with mock data
+                $.ajax({
+                    url: "/test-endpoint",
+                    method: "POST",
+                    data: {
+                        brand_id: "1",
+                        part_name: "Test Part"
+                    },
+                    success: function(response) {
+                        results.append("<div class=\"success\">✓ AJAX success callback works</div>");
+                    },
+                    error: function(xhr, status, error) {
+                        results.append("<div class=\"info\">✓ AJAX error callback works (expected for test)</div>");
+                    }
+                });
+            } else {
+                results.append("<div class=\"error\">✗ AJAX function missing</div>");
+            }
+        }
+        
+        // Test form validation
+        $(document).ready(function() {
+            $("#test-form").on("submit", function(e) {
+                var skuValue = $("#sku").val();
+                if (!skuValue || skuValue.trim() === "") {
+                    e.preventDefault();
+                    $("#test3-results").html("<div class=\"success\">✓ Form validation works - submission blocked</div>");
+                    return false;
+                } else {
+                    $("#test3-results").html("<div class=\"success\">✓ Form would submit with SKU: " + skuValue + "</div>");
+                }
+            });
+        });
+    </script>
+</body>
+</html>

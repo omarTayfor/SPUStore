@@ -1,0 +1,123 @@
+brand,model,production_years,part_name,category,price,description,stock_quantity
+Ford,Taurus,2013-2019,Transmission Mount Upper Left,Engine  ,786,,1
+Ford,Taurus,2013-2019,Engine Mount Front Right,Engine  ,800,,1
+Ford,Taurus,2013-2019,Torque Strut Mount Rear Lower,Engine  ,85,,5
+Ford,Taurus,2013-2019,CV Axle Right,Drivetrain  ,120,,2
+Ford,Taurus,2013-2019,CV Axle Left,Drivetrain  ,250,,1
+Ford,Taurus,2013-2019,Brake Rotor Front,Mechanical,180,,3
+Ford,Taurus,2013-2019,Brake Rotor Rear,Mechanical,150,,2
+Ford,Taurus,2013-2019,Shock Absorber Front Right,Suspension  ,25,,10
+Ford,Taurus,2013-2019,Shock Absorber Front Left,Suspension  ,200,,1
+Ford,Taurus,2013-2019, Shock Absorber Rear,Suspension  ,300,,4
+Ford,Taurus,2013-2019,Control Arm Front Right ,Suspension  ,300,,2
+Ford,Taurus,2013-2019, Control Arm Front Left,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Control Arm Rear Right Upper,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Control Arm Rear Left Upper,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Control Arm Rear Lower,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Control Arm Rear Upper Forward,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Trailing Arm Rear,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Sway Bar Link Front Right,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Sway Bar Link Front Left,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Sway Bar Link Rear Right,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Sway Bar Link Rear Left,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Stabilizer Bar Front,Suspension  ,300,,2
+Ford,Taurus,2013-2019,Stabilizer Bar Rear,Suspension  ,300,,2
+Ford,Taurus,2013-2019,AC Compressor,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,AC Condenser,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,AC Evaporator,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,AC Blower Motor,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,AC Control Unit,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,AC Refrigerant Hose Discharge Line High Pressure ,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,AC Refrigerant Hose Suction Line Low Pressure ,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,Ambient Air Temperature Sensor,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,Cabin Air Temperature Sensor,Heat & Air Conditioning  ,300,,2
+Ford,Taurus,2013-2019,Catalytic Converter Front,Exhaust System,300,,2
+Ford,Taurus,2013-2019,Brake Caliper Front Right,Braking System,300,,2
+Ford,Taurus,2013-2019,Brake Caliper Front left,Braking System,300,,2
+Ford,Taurus,2013-2019,Brake Caliper Rear Right,Braking System,300,,2
+Ford,Taurus,2013-2019,Brake Caliper Rear Left,Braking System,300,,2
+Ford,Taurus,2013-2019,Brake Master Cylinder,Braking System,300,,2
+Ford,Taurus,2013-2019,Brake Booster,Braking System,300,,2
+Ford,Taurus,2013-2019,ABS Wheel Speed Sensor Front,Braking System,300,,2
+Ford,Taurus,2013-2019,ABS Wheel Speed Sensor Rear,Braking System,300,,2
+Ford,Taurus,2013-2019,ABS Module,Braking System,300,,2
+Ford,Taurus,2013-2019,Steering Rack,Steering System,300,,2
+Ford,Taurus,2013-2019,Steering Column,Steering  ,300,,2
+Ford,Taurus,2013-2019,Steering Wheel,Steering  ,300,,2
+Ford,Taurus,2013-2019,Steering Knuckle Right,Steering  ,300,,2
+Ford,Taurus,2013-2019,Steering Knuckle Left,Steering  ,300,,2
+Ford,Taurus,2013-2019,Fuel Pump,Fuel & Air  ,300,,2
+Ford,Taurus,2013-2019,Fuel Tank,Fuel & Air  ,300,,2
+Ford,Taurus,2013-2019,Fuel Cap,Fuel & Air  ,300,,2
+Ford,Taurus,2013-2019,Radiator,Cooling System,300,,2
+Ford,Taurus,2013-2019,Radiator Fan,Cooling System,300,,2
+Ford,Taurus,2013-2019,Coolant Reservoir,Cooling System,300,,2
+Ford,Taurus,2013-2019,Radiator Hose Upper,Cooling System,300,,2
+Ford,Taurus,2013-2019,Radiator Hose Lower,Cooling System,300,,2
+Ford,Taurus,2013-2019,Cooling Temperature Sensor,Cooling System,300,,2
+Ford,Taurus,2013-2019,Alternator,Electrical,300,,2
+Ford,Taurus,2013-2019,Starter Motor,Electrical,300,,2
+Ford,Taurus,2013-2019,Fuses Box,Electrical,300,,2
+Ford,Taurus,2013-2019,Engine Control Unit,Electrical,300,,2
+Ford,Taurus,2013-2019,Throttle Position Sensor,Electrical,300,,2
+Ford,Taurus,2013-2019,Oxygen Sensor,Electrical,300,,2
+Ford,Taurus,2013-2019,Starter Motor,Electrical,300,,2
+Ford,Taurus,2013-2019,ECU Engine Control Unit,Electrical,300,,2
+Ford,Taurus,2013-2019,Wiring Harness,Electrical,300,,2
+Ford,Taurus,2013-2019,Ignition Switch,Electrical,300,,2
+Ford,Taurus,2013-2019,Window Motor Front Left,Electrical,300,,2
+Ford,Taurus,2013-2019,Window Motor Front Right,Electrical,300,,2
+Ford,Taurus,2013-2019,Door Lock Actuator,Electrical,300,,2
+Ford,Taurus,2013-2019,Headlight Left,Electrical,300,,2
+Ford,Taurus,2013-2019,Headlight Right,Electrical,300,,2
+Ford,Taurus,2013-2019,Tail Light Left,Electrical,300,,2
+Ford,Taurus,2013-2019,Tail Light Right,Electrical,300,,2
+Ford,Taurus,2013-2019,Fog Light Front,Electrical,300,,2
+Ford,Taurus,2013-2019,Fog Light Rear,Electrical,300,,2
+Ford,Taurus,2013-2019,Front Right Fender,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Front Left Fender,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Rear Right Fender,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Rear Left Fender,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Front Bumper,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Rear Bumper,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Hood,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Trunk Lid,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Roof,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Front Right Door,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Front Left Door,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Rear Right Door,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Rear Left Door,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Side Mirror Right,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Side Mirror Left,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Windshield,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Rear Windshield,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Door Handle Front Right,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Door Handle Front Left,Body & Lamp Assembly  ,300,,2
+Ford,Taurus,2013-2019,Driver Front Seat,Interior,300,,2
+Ford,Taurus,2013-2019,Passenger Front Seat,Interior,300,,2
+Ford,Taurus,2013-2019,Rear Seat,Interior,300,,2
+Ford,Taurus,2013-2019,Driver Side Door Panel,Interior,300,,2
+Ford,Taurus,2013-2019,Passenger Side Door Panel,Interior,300,,2
+Ford,Taurus,2013-2019,Rear Left Door Panel,Interior,300,,2
+Ford,Taurus,2013-2019,Rear Right Door Panel,Interior,300,,2
+Ford,Taurus,2013-2019,Dashboard,Interior,300,,2
+Ford,Taurus,2013-2019,Center Console,Interior,300,,2
+Ford,Taurus,2013-2019,Steering Wheel,Interior,300,,2
+Ford,Taurus,2013-2019,Gear Knob,Interior,300,,2
+Ford,Taurus,2013-2019,Floor Mats,Interior,300,,2
+Ford,Taurus,2013-2019,Seat Belt Driver,Interior,300,,2
+Ford,Taurus,2013-2019,Seat Belt Passenger,Interior,300,,2
+Ford,Taurus,2013-2019,Headliner,Interior,300,,2
+Ford,Taurus,2013-2019,Sun Visor Driver,Interior,300,,2
+Ford,Taurus,2013-2019,Sun Visor Passenger,Interior,300,,2
+Ford,Taurus,2013-2019,air intake manifold,Fuel & Air  ,300,,2
+Ford,Taurus,2013-2019,wheel hub Front Right,Wheel,300,,2
+Ford,Taurus,2013-2019,wheel hub Front left,Wheel,300,,2
+Ford,Taurus,2013-2019,wheel hub Rear Right,Wheel,300,,2
+Ford,Taurus,2013-2019,wheel hub Rear Left,Wheel,300,,2
+Ford,Taurus,2013-2019,instrument panel,Interior,300,,2
+Ford,Taurus,2013-2019,Infotainment screen,Interior,300,,2
+Ford,Taurus,2013-2019,High Pressure Pump 4 Cylinder,Fuel & Air  ,300,,2
+Ford,Taurus,2013-2019,V6 Right Turbo,Exhaust & Emission  ,300,,2
+Ford,Taurus,2013-2019,V6 Left Turbo,Exhaust & Emission  ,300,,2
+Ford,Taurus,2013-2019,I4 Turbo,Exhaust & Emission  ,300,,2

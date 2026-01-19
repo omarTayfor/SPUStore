@@ -1,0 +1,39 @@
+{
+    "score": 85,
+    "grade": "A",
+    "results": {
+        "page_load_times": {
+            "Home Page": 3.0604491233825684,
+            "Products Page": 3.056452989578247,
+            "Search Results": 2.196484088897705,
+            "Login Page": 2.3107011318206787,
+            "About Page": 2.300424098968506
+        },
+        "average_load_time": 2.584902286529541,
+        "file_system_performance": {
+            "write_time": 0.00462794303894043,
+            "read_time": 0.021022796630859375
+        },
+        "memory_usage": {
+            "initial": 2097152,
+            "peak": 2097152,
+            "limit": "5120M",
+            "test_operation": 0
+        },
+        "image_optimization": {
+            "total_images": 14,
+            "total_size": 566626,
+            "large_images": 0,
+            "unoptimized_images": 0
+        },
+        "asset_optimization": {
+            "css_files": 3,
+            "js_files": 5,
+            "css_size": 16491,
+            "js_size": 105253,
+            "minified_css": 0,
+            "minified_js": 0
+        }
+    },
+    "timestamp": "2025-07-18 05:22:56"
+}

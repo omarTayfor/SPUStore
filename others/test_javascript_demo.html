@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>اختبار JavaScript</title>
+</head>
+<body>
+    <div id="test-container">
+        <select id="test-select">
+            <option value="">اختر خيار</option>
+            <option value="1">خيار 1</option>
+            <option value="2">خيار 2</option>
+        </select>
+        <div id="result"></div>
+    </div>
+
+    <script>
+        // Copy the jQuery alternative from admin.blade.php
+        function $(selector) {
+            if (typeof selector === "function") {
+                if (document.readyState === "loading") {
+                    document.addEventListener("DOMContentLoaded", selector);
+                } else {
+                    selector();
+                }
+                return;
+            }
+            
+            var elements = [];
+            
+            try {
+                if (typeof selector === "string") {
+                    elements = document.querySelectorAll(selector);
+                } else if (selector && selector.nodeType) {
+                    elements = [selector];
+                } else if (selector && selector.length !== undefined) {
+                    elements = selector;
+                }
+            } catch (e) {
+                console.error("Invalid selector:", selector);
+                elements = [];
+            }
+            
+            if (elements && elements.length !== undefined && !Array.isArray(elements)) {
+                elements = Array.prototype.slice.call(elements);
+            }
+            
+            return {
+                length: elements.length,
+                val: function(value) {
+                    if (value !== undefined) {
+                        elements.forEach(function(el) {
+                            if (el.value !== undefined) {
+                                el.value = value;
+                            }
+                        });
+                        return this;
+                    }
+                    return elements[0] && elements[0].value !== undefined ? elements[0].value : "";
+                },
+                html: function(content) {
+                    if (content !== undefined) {
+                        elements.forEach(function(el) {
+                            el.innerHTML = content;
+                        });
+                        return this;
+                    }
+                    return elements[0] ? elements[0].innerHTML : "";
+                },
+                on: function(event, handler) {
+                    elements.forEach(function(el) {
+                        el.addEventListener(event, handler);
+                    });
+                    return this;
+                },
+                change: function(handler) {
+                    return this.on("change", handler);
+                }
+            };
+        }
+
+        // Test the functionality
+        $(function() {
+            console.log("✅ Document ready works");
+            
+            $("#test-select").change(function() {
+                var value = $("#test-select").val();
+                $("#result").html("Selected: " + value);
+                console.log("✅ Change event works, selected:", value);
+            });
+            
+            console.log("✅ Event binding works");
+        });
+    </script>
+</body>
+</html>
